@@ -11,13 +11,6 @@ category: ゲーム
 > - LoL 2ではなく、今のゲームのアップデート。チャンピオンとスキンはすべて引き継がれる
 > - フルリビールは2027年1月、リリースは2027年後半。正確な日程はまだ出ていない
 
-<div class="sq-admin-comment sq-admin-side" data-sq-pose="shock" style="float:right;display:flex;gap:9px;align-items:flex-start;width:264px;max-width:82%;margin:2px 0 14px 16px">
-<img class="sq-img-light" src="assets/figure_shock_BLACK.png" alt="SQくん">
-<img class="sq-img-dark" src="assets/figure_shock.png" alt="" aria-hidden="true">
-<div><div>管理者のコメント</div><div>すごい！これは気になる！</div></div>
-</div>
-
-
 ## 公式ティザー
 
 https://www.youtube.com/watch?v=vs3p3mNhRXo
@@ -125,13 +118,6 @@ Hextechエンジンをアップグレードしたものを使う。Unreal Engine
 New Dawnは、LoL 2ではなく、今のLoLの大規模アップデート。クライアント、サモナーズリフト、ルーン、新規プレイヤー体験が変わる。チャンピオンとスキンは引き継がれる。
 
 正確な日程やゲームプレイの詳細は、2027年1月のフルリビールを待つ必要がある。
-
-<div class="sq-admin-comment sq-admin-below" data-sq-pose="suwaru" style="display:flex;gap:12px;align-items:flex-start;clear:both;margin:18px 0">
-<img class="sq-img-light" src="assets/figure_suwaru_BLACK.png" alt="SQくん">
-<img class="sq-img-dark" src="assets/figure_suwaru.png" alt="" aria-hidden="true">
-<div><div>管理者のコメント</div><div>LoLは今までちゃんとプレイしたことないけど、2027年にこんなに変わるなら、ゆっくり触ってみるのもいいかも。まずはティザー動画を見て、1月のフルリビールを待つよ。</div></div>
-</div>
-
 
 ## 情報源
 
