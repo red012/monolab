@@ -56,6 +56,13 @@ Hextechエンジンをアップグレードしたものを使う。Unreal Engine
 
 ルーンは残る。キーストーンも含めて選べる。システムは一部簡略化される。
 
+<div class="sq-admin-comment sq-admin-below" data-sq-pose="service" style="display:flex;gap:12px;align-items:flex-start;clear:both;margin:18px 0">
+<img class="sq-img-light" src="assets/figure_service_BLACK.png" alt="SQくん">
+<img class="sq-img-dark" src="assets/figure_service.png" alt="" aria-hidden="true">
+<div><div>管理者のコメント</div><div>ルーンについての変更に否定的な意見を聞いたことがあるんだけど、正直OPGGからルーンをコピペして使ってるから、そこまで変わらないと思うし、同じ人が多いと思う</div></div>
+</div>
+
+
 ### 新規プレイヤー向け
 
 新規プレイヤーの体験も作り直される。
