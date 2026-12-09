@@ -15,7 +15,7 @@ category: ゲーム
 
 https://www.youtube.com/watch?v=vs3p3mNhRXo
 
-公式のティザー動画。2026年11月14日、Worlds 2026の決勝で公開された。
+公式のティザー動画。2026年11月14日に公開された。
 
 https://www.leagueoflegends.com/en-us/new-dawn/
 
@@ -74,11 +74,6 @@ Hextechエンジンをアップグレードしたものを使う。Unreal Engine
 - ランクのリセット「Ranked Rush」：全員の表示ランクがIron IVに戻る。MMRは変わらない
 - ARAMの「Mayhem」アップデート
 
-## eスポーツ2027
-
-- First Stand: All In：中国で開催
-- MSI 2027：スペイン・バレンシアで開催
-- Worlds 2027：スイスステージは名古屋、準々決勝・準決勝は韓国・水原、決勝は韓国・ソウルで開催
 
 ## 確定情報と噂の比較
 
@@ -107,8 +102,7 @@ Hextechエンジンをアップグレードしたものを使う。Unreal Engine
 | 日付 | 出来事 |
 | --- | --- |
 | 2025年12月18日 | 「League Next」として報道され、Riotが確認 |
-| 2026年11月13日 | eスポーツ2027の開催地を発表 |
-| 2026年11月14日 | Worlds 2026決勝でNew Dawnのティザーを公開 |
+| 2026年11月14日 | 「New Dawn」のティザーを公開 |
 | 2026年11月16日 | ルーンやエンジンについて補足説明、シーズン1の開発アップデートを公開 |
 | 2027年1月 | フルリビールとシーズン1開始、プレイテスト開始 |
 | 2027年後半 | New Dawnリリース |
@@ -121,8 +115,8 @@ New Dawnは、LoL 2ではなく、今のLoLの大規模アップデート。ク�
 
 ## 情報源
 
-- 公式 New Dawn ハブ：https://www.leagueoflegends.com/en-us/new-dawn/
-- 公式ティザー：https://www.leagueoflegends.com/en-au/news/game-updates/new-dawn-teaser/
-- 公式シーズン1 2027開発アップデート：https://www.leagueoflegends.com/ja-jp/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/
-- Polygon：https://www.polygon.com/league-of-legends-with-new-dawn-reveal-worlds-2026/
-- esports.gg：https://esports.gg/guides/league-of-legends/league-of-legends-new-dawn-new-summoners-rift-client-and-more/
+- [公式 New Dawn ハブ](https://www.leagueoflegends.com/en-us/new-dawn/)
+- [公式ティザー](https://www.leagueoflegends.com/en-au/news/game-updates/new-dawn-teaser/)
+- [公式シーズン1 2027開発アップデート](https://www.leagueoflegends.com/ja-jp/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/)
+- [Polygon](https://www.polygon.com/league-of-legends-with-new-dawn-reveal-worlds-2026/)
+- [esports.gg](https://esports.gg/guides/league-of-legends/league-of-legends-new-dawn-new-summoners-rift-client-and-more/)
