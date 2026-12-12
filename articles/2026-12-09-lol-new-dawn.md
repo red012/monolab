@@ -9,8 +9,6 @@ thumbnail_source_url: "https://www.youtube.com/watch?v=vs3p3mNhRXo"
 
 # LoLが2027年に一新「New Dawn」 今判明していること
 
-サムネイル画像出典：[Riot Games 公式YouTube「New Dawn」ティザー動画](https://www.youtube.com/watch?v=vs3p3mNhRXo)
-
 > **要点まとめ**
 > - LoLが2027年に大規模アップデート「New Dawn」で一新される
 > - LoL 2ではなく、今のゲームのアップデート。チャンピオンとスキンはすべて引き継がれる
