@@ -7,14 +7,6 @@ thumbnail_source: "Epic Games 公式ブログ『新しいEpic Games Launcherの�
 thumbnail_source_url: "https://store.epicgames.com/en-US/news/epic-games-launcher-preview"
 ---
 
-## 要点まとめ
-
-- Epic Games Launcherの新しいプレビュー版が2026年10月14日に公開された。
-- 旧ランチャーを一から作り直したもので、起動やライブラリの読み込みが速くなったとしている。
-- Windows、macOSに加え、初めてLinuxにネイティブ対応した。
-- トップバーをカスタマイズでき、ライブラリにコレクション機能が追加された。
-- まだプレビュー版で、一部のソーシャル機能やアカウント管理機能は入っていない。
-
 ## 新しいランチャーとは
 
 Epic Games Launcherの新しいプレビュー版。
@@ -125,7 +117,7 @@ Epic Games Launcherが、2026年10月14日に新しいプレビュー版にな�
 
 起動やライブラリの読み込みが速くなり、トップバーのカスタマイズやコレクション機能、Linux対応が追加された。
 
-まだプレビュー版で、一部の機能は入っていない。
+まだプレビュー版で、一部のソーシャル機能やアカウント管理機能は入っていない。
 
 正式版のリリース日は未定だ。
 
