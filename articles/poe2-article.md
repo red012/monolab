@@ -2,9 +2,9 @@
 title: "Path of Exile 2が正式リリース、基本プレイ無料に 今から始めるなら知っておきたいこと"
 date: 2026-12-12
 category: ゲーム
-thumbnail: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/header.jpg"
-thumbnail_source: "Steam ストア『Path of Exile 2』（Grinding Gear Games）"
-thumbnail_source_url: "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+thumbnail: "assets/thumb-poe2.jpg"
+thumbnail_source: "Grinding Gear Games 公式プレスキット『Path of Exile 2』キーアート"
+thumbnail_source_url: "https://www.pathofexile.com/forum/view-thread/3587754"
 ---
 
 ## 要点まとめ
@@ -78,7 +78,7 @@ Path of Exile 2は、約2年の早期アクセスを経て、2026年12月12日�
 
 ## 情報源
 
-- [サムネイル画像出典：Steam ストア『Path of Exile 2』（Grinding Gear Games）](https://store.steampowered.com/app/2694490/Path_of_Exile_2/)
+- [サムネイル画像出典：Grinding Gear Games 公式プレスキット『Path of Exile 2』キーアート](https://www.pathofexile.com/forum/view-thread/3587754)
 - [公式プレスキット（ロゴ等、早期アクセス発表時）](https://web.poecdn.com/public/news/PoE2_Early_Access_Livestream_Nov22/EarlyAccessPressKit_Logos.zip)
 - [Path of Exile 2: 1.0 正式リリース FAQ（公式）](https://pathofexile2.com/news/590)
 - [まもなくPath of Exile 2 正式リリース - 知っておくべきこと（公式）](https://pathofexile2.com/community/post/1432)
