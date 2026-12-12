@@ -7,14 +7,6 @@ thumbnail_source: "Grinding Gear Games 公式プレスキット『Path of Exile 
 thumbnail_source_url: "https://www.pathofexile.com/forum/view-thread/3587754"
 ---
 
-## 要点まとめ
-
-- Path of Exile 2（PoE2）がバージョン1.0で正式リリースされ、基本プレイ無料になった。
-- 日本時間2026年12月12日午前4時に配信開始。早期アクセスは2024年12月から約2年続いた。
-- 新クラス「シャドウ」「デュエリスト」と、アクト5・アクト6が追加され、キャンペーンが完結する。
-- 新リーグ「Conquerors of Wraeclast」も開幕。対応プラットフォームはPC（Steam／Epic Games Store）、Mac、PS5、Xbox Series X|S。
-- 正式リリース後のSteam同時接続者数は約57万人を超えた。
-
 ## 正式リリースの内容
 
 Path of Exile 2は、Grinding Gear Gamesが開発するハクスラ型アクションRPGだ。
@@ -83,6 +75,10 @@ PCスタンドアロン、Steam、Mac、Epic Games Store、Xbox Series、PlaySta
 Path of Exile 2は、約2年の早期アクセスを経て、2026年12月12日に基本プレイ無料の正式版としてリリースされた。
 
 新クラス2つとアクト5・アクト6の追加でキャンペーンが完結し、新リーグも開幕した。
+
+配信開始は日本時間2026年12月12日午前4時だった。
+
+正式リリース後のSteam同時接続者数は約57万人を超えた。
 
 今まで気になっていた人にとっては、始めやすいタイミングだ。
 
