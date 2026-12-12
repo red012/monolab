@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://red012.github.io/sub-quest-00/sitemap.xml
