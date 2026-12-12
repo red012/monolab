@@ -2,9 +2,14 @@
 title: LoLが2027年に一新「New Dawn」 今判明していること
 date: 2026-12-09
 category: ゲーム
+thumbnail: "https://i.ytimg.com/vi/vs3p3mNhRXo/hqdefault.jpg"
+thumbnail_source: "Riot Games 公式YouTube「New Dawn」ティザー動画"
+thumbnail_source_url: "https://www.youtube.com/watch?v=vs3p3mNhRXo"
 ---
 
 # LoLが2027年に一新「New Dawn」 今判明していること
+
+サムネイル画像出典：[Riot Games 公式YouTube「New Dawn」ティザー動画](https://www.youtube.com/watch?v=vs3p3mNhRXo)
 
 > **要点まとめ**
 > - LoLが2027年に大規模アップデート「New Dawn」で一新される
@@ -115,6 +120,7 @@ New Dawnは、LoL 2ではなく、今のLoLの大規模アップデート。ク�
 
 ## 情報源
 
+- [サムネイル画像出典：Riot Games 公式YouTube「New Dawn」ティザー動画](https://www.youtube.com/watch?v=vs3p3mNhRXo)
 - [公式 New Dawn ハブ](https://www.leagueoflegends.com/en-us/new-dawn/)
 - [公式ティザー](https://www.leagueoflegends.com/en-au/news/game-updates/new-dawn-teaser/)
 - [公式シーズン1 2027開発アップデート](https://www.leagueoflegends.com/ja-jp/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001/)
